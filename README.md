@@ -4,6 +4,10 @@ Application web pour rechercher un master, consulter sa fiche détaillée et com
 
 Projet universitaire en équipe (SAE 301/303).
 
+![Page d'accueil de MASTER+](docs/accueil.png)
+
+![Recherche de masters](docs/recherche.png)
+
 ## Fonctionnalités
 
 - Recherche multi-mots-clés par mention et établissement
